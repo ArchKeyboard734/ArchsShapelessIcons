@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from icon_render import ROOT, render  # noqa: E402
 
-BLACK = (0, 0, 0)          # black background 
+BLACK = (0, 0, 0)          # black background
 DARK = (47, 47, 47)        # the app drawer
 WORK = Path("work")
 REFS = Path("refs")

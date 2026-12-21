@@ -1254,7 +1254,7 @@ public class MainActivity extends Activity {
         box.addView(step(R.drawable.ic_warning, Ui.WARN, "Orange mark",
                 "The app changed since its icon was made, so the pack doesn't recognise it right now."));
         box.addView(step(R.drawable.ic_download, Ui.TEXT, "Missing icons",
-                "Tap Export, pick Apps without an icon, then send the zip to Claude."));
+                "Tap Export, pick Apps without an icon, then review and attach the ZIP to an icon request."));
         TextView version = Ui.text(this, "Version " + Exporter.versionName(this)
                 + (index != null ? " · " + index.packIcons + " icons" : ""), 12, Ui.TEXT_FAINT, false);
         version.setPadding(0, dp(20), 0, 0);

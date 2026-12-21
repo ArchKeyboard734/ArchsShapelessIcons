@@ -62,4 +62,4 @@ gradle assembleDebug
 
 Source drawings live in `icons/src/`, rendered icons in `icons/png/`, and app mappings in `icons/appfilter.json`. See [design rules](docs/DESIGN_RULES.md) and [icon workflow](docs/ICON_PROCESS.md).
 
-GitHub Actions builds and publishes signed APKs using the version in `version.txt`.
+GitHub Actions builds and publishes signed APKs on every push to main, using `version.txt` and the workflow run number.

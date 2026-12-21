@@ -5,6 +5,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: asi-release
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -23,14 +27,12 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      # The release number comes from version.txt, raised by 0.1 every release: 9.9, 10.0, 10.1.
-      # If that number was already released (a push without a version raise), it skips the build and
-      # finishes without an error, so an old release is never overwritten.
+      # Each workflow run gets its own release version.
       - name: Read version
         run: |
-          VERSION=$(tr -d '[:space:]' < version.txt)
+          VERSION=$(tr -d '[:space:]' < version.txt).${GITHUB_RUN_NUMBER}
           if git ls-remote --exit-code --tags origin "refs/tags/v$VERSION" > /dev/null; then
-            echo "v$VERSION is already released: nothing to build. Raise the number in version.txt to make a new release."
+            echo "v$VERSION is already released: nothing to build. This workflow run has already published its APK."
             echo "SKIP=1" >> "$GITHUB_ENV"
             exit 0
           fi
