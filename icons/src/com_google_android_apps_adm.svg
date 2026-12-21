@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 380 380" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;">
+    <path d="M317,190C317,120.33 259.67,63 190,63L190,113.891C243.761,113.891 258.612,136.239 258.612,190L317,190Z" style="fill:rgb(234,67,53);fill-rule:nonzero;stroke:rgb(234,67,53);stroke-width:6px;"/>
+    <path d="M63,190C63,259.67 120.33,317 190,317L190,263.41C136.239,263.41 114.791,243.761 114.791,190L63,190Z" style="fill:rgb(251,188,4);fill-rule:nonzero;stroke:rgb(251,188,4);stroke-width:6px;"/>
+    <path d="M190,95C137.885,95 95,137.885 95,190L150,190C150,168.057 168.057,150 190,150L190,95Z" style="fill:rgb(102,157,246);fill-rule:nonzero;"/>
+    <path d="M285,190C285,137.885 242.115,95 190,95L190,150C211.943,150 230,168.057 230,190L285,190Z" style="fill:rgb(25,103,210);fill-rule:nonzero;"/>
+    <path d="M190,285C242.115,285 285,242.115 285,190L230,190C230,211.943 211.943,230 190,230L190,285Z" style="fill:rgb(91,185,116);fill-rule:nonzero;"/>
+    <path d="M95,190C95,242.115 137.885,285 190,285L190,230C168.057,230 150,211.943 150,190L95,190Z" style="fill:rgb(30,142,62);fill-rule:nonzero;"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 65 310 381">
+<!-- Microsoft Authenticator, flat colours (Arch: no gradients on the Microsoft apps) -->
+<defs>
+<clipPath id="c"><path id="sh" d="M100 196Q100 162 132 160Q255 150 378 160Q410 162 410 196C410 310 350 396 262 444Q255 448 248 444C160 396 100 310 100 196Z"/></clipPath>
+</defs>
+<path d="M172.500 200V171A83.500 83.500 0 0 1 339.500 171V200" fill="none" stroke="#1F5A9E" stroke-width="45"/>
+<use href="#sh" fill="#0B6FCB"/>
+<g clip-path="url(#c)"><path d="M126 460C126 360 180 308 255 308S384 360 384 460Z" fill="#38BDF4"/></g>
+<circle cx="255" cy="241" r="53" fill="#38BDF4"/>
+</svg>

@@ -1,0 +1,968 @@
+{
+  "com_digibites_accubattery": {
+    "label": "AccuBattery"
+  },
+  "com_alarmclock_xtreme_free": {
+    "label": "Alarm Clock Xtreme"
+  },
+  "com_kaanelloed_iconeration": {
+    "label": "Alembicons"
+  },
+  "com_jafolders_allefolders": {
+    "label": "AlleFolders"
+  },
+  "com_amazon_mshop_android_shopping": {
+    "label": "Amazon Shopping"
+  },
+  "com_stellarstudiogames_abcandybirds": {
+    "label": "Angry Crusher Catapult"
+  },
+  "com_oceanwing_soundcore": {
+    "label": "Anker soundcore"
+  },
+  "com_armmc_app": {
+    "label": "Anvil-MC"
+  },
+  "cm_aptoide_pt": {
+    "label": "Aptoide"
+  },
+  "com_google_android_apps_googleassistant": {
+    "label": "Assistant"
+  },
+  "com_aurora_store": {
+    "label": "Aurora Store"
+  },
+  "com_azure_authenticator": {
+    "label": "Authenticator"
+  },
+  "com_llamalab_automate": {
+    "label": "Automate"
+  },
+  "com_handycloset_android_eraser": {
+    "label": "Background Eraser"
+  },
+  "com_playstack_balatro_android": {
+    "label": "Balatro"
+  },
+  "com_oneapps_batterynotification": {
+    "label": "Battery Sound"
+  },
+  "com_beeper_android": {
+    "label": "Beeper"
+  },
+  "com_sirma_mobile_bible_android": {
+    "label": "Bible"
+  },
+  "com_bol_shop": {
+    "label": "bol"
+  },
+  "ee_mtakso_client": {
+    "label": "Bolt"
+  },
+  "com_brave_browser": {
+    "label": "Brave"
+  },
+  "com_supercell_brawlstars": {
+    "label": "Brawl Stars"
+  },
+  "com_bunq_android": {
+    "label": "bunq"
+  },
+  "nl_burgerking_app": {
+    "label": "Burger King NL"
+  },
+  "com_samruston_buzzkill": {
+    "label": "BuzzKill"
+  },
+  "com_cakewallet_cake_wallet": {
+    "label": "Cake Wallet"
+  },
+  "com_google_android_calculator": {
+    "label": "Calculator"
+  },
+  "com_google_android_calendar": {
+    "label": "Calendar"
+  },
+  "com_azizi_calorie_calculator": {
+    "label": "Calorie Calculator"
+  },
+  "com_nothing_camera": {
+    "label": "Camera"
+  },
+  "com_instructure_candroid": {
+    "label": "Canvas"
+  },
+  "com_openai_chatgpt": {
+    "label": "ChatGPT"
+  },
+  "com_android_chrome": {
+    "label": "Chrome"
+  },
+  "com_anthropic_claude": {
+    "label": "Claude"
+  },
+  "com_google_android_deskclock": {
+    "label": "Clock"
+  },
+  "com_google_android_contacts": {
+    "label": "Contacts"
+  },
+  "eu_coolblue_shop": {
+    "label": "Coolblue"
+  },
+  "com_yodo1_crossyroad": {
+    "label": "Crossy Road"
+  },
+  "com_deepseek_chat": {
+    "label": "DeepSeek"
+  },
+  "nl_rijksoverheid_digid_pub": {
+    "label": "DigiD"
+  },
+  "com_discord": {
+    "label": "Discord"
+  },
+  "custom_discord": {
+    "label": "DISCXRD"
+  },
+  "com_google_android_apps_docs_editors_docs": {
+    "label": "Docs"
+  },
+  "tweeter_gif_twittervideodownloader": {
+    "label": "Downmio"
+  },
+  "com_google_android_apps_docs": {
+    "label": "Drive"
+  },
+  "com_nothing_essentialapps": {
+    "label": "Essential Apps"
+  },
+  "com_etsy_android": {
+    "label": "Etsy"
+  },
+  "com_etsy_butter_sell_on_etsy": {
+    "label": "Etsy Seller"
+  },
+  "org_fdroid_fdroid": {
+    "label": "F-Droid"
+  },
+  "com_facebook_katana": {
+    "label": "Facebook"
+  },
+  "com_fairtrack_app": {
+    "label": "FairTrack"
+  },
+  "com_fbto_fbtozorg": {
+    "label": "FBTO Zorg app"
+  },
+  "filesearcher_filefinder_everything_searcheverything": {
+    "label": "FileFinder"
+  },
+  "com_google_android_apps_nbu_files": {
+    "label": "Files"
+  },
+  "com_google_android_apps_adm": {
+    "label": "Find Hub"
+  },
+  "com_jndapp_flora_material_iconpack": {
+    "label": "Flora"
+  },
+  "family_fomo_app": {
+    "label": "fomo"
+  },
+  "org_futo_inputmethod_latin": {
+    "label": "FUTO Keyboard"
+  },
+  "com_nothing_gallery": {
+    "label": "Gallery"
+  },
+  "com_google_android_apps_bard": {
+    "label": "Gemini"
+  },
+  "com_media_zatashima_studio": {
+    "label": "GIF Maker-Editor"
+  },
+  "com_github_android": {
+    "label": "GitHub"
+  },
+  "com_nothing_glyph": {
+    "label": "Glyph"
+  },
+  "com_google_android_gm": {
+    "label": "Gmail"
+  },
+  "com_google_android_googlequicksearchbox": {
+    "label": "Google"
+  },
+  "erfanrouhani_hapticfeedback": {
+    "label": "Haptic feedback"
+  },
+  "nl_dcentralize_beltegoed_hollandsnieuwe": {
+    "label": "hollandsnieuwe"
+  },
+  "com_google_android_apps_chromecast_app": {
+    "label": "Home"
+  },
+  "com_huawei_health": {
+    "label": "Huawei Health"
+  },
+  "jp_ne_ibis_ibispaintx_app": {
+    "label": "ibisPaint X"
+  },
+  "com_ing_mobile": {
+    "label": "ING"
+  },
+  "fr_mathis_invisiblewidget": {
+    "label": "Invisible Widget"
+  },
+  "com_justwatch_justwatch": {
+    "label": "JustWatch"
+  },
+  "org_kde_kdeconnect_tp": {
+    "label": "KDE Connect"
+  },
+  "com_google_android_keep": {
+    "label": "Keep Notes"
+  },
+  "io_github_sds100_keymapper": {
+    "label": "Key Mapper"
+  },
+  "com_pulsenet_inputset": {
+    "label": "KeyLinker"
+  },
+  "com_kraken_pay_app": {
+    "label": "Krak"
+  },
+  "com_kraken_invest_app": {
+    "label": "Kraken"
+  },
+  "com_kraken_trade": {
+    "label": "Kraken Pro"
+  },
+  "com_kraken_superwallet": {
+    "label": "Kraken Wallet"
+  },
+  "org_lds_ldssa": {
+    "label": "Library"
+  },
+  "org_proninyaroslav_libretorrent": {
+    "label": "LibreTorrent"
+  },
+  "com_life360_android_safetymapd": {
+    "label": "Life360"
+  },
+  "com_golightyear_mobile": {
+    "label": "Lightyear"
+  },
+  "com_limebike": {
+    "label": "Lime"
+  },
+  "com_lscsmartconnection_smart": {
+    "label": "LSC Smart Connect"
+  },
+  "com_google_android_apps_maps": {
+    "label": "Maps"
+  },
+  "nl_marktplaats_android": {
+    "label": "Marktplaats"
+  },
+  "me_zhanghai_android_files": {
+    "label": "Material Files"
+  },
+  "nl_com_media_markt": {
+    "label": "MediaMarkt"
+  },
+  "com_google_android_apps_tachyon": {
+    "label": "Meet"
+  },
+  "com_google_android_apps_messaging": {
+    "label": "Messages"
+  },
+  "com_livestream_mevo": {
+    "label": "Mevo"
+  },
+  "com_touchtype_swiftkey": {
+    "label": "Microsoft SwiftKey Keyboard"
+  },
+  "com_mojang_minecraftpe": {
+    "label": "Minecraft"
+  },
+  "com_mixplorer": {
+    "label": "MiX"
+  },
+  "com_panshen_motioncure": {
+    "label": "MotionEase"
+  },
+  "com_pryshedko_mtisland": {
+    "label": "MT Capsule"
+  },
+  "com_prpr_musedash": {
+    "label": "MuseDash"
+  },
+  "com_dhlparcel_nl": {
+    "label": "My DHL"
+  },
+  "com_gameloft_android_anmp_gloftpohm": {
+    "label": "My Little Pony"
+  },
+  "com_netflix_mediaclient": {
+    "label": "Netflix"
+  },
+  "org_schabi_newpipe": {
+    "label": "NewPipe"
+  },
+  "nl_ns_android_activity": {
+    "label": "NS"
+  },
+  "com_opautoclicker_autoclicker": {
+    "label": "OP Auto Clicker"
+  },
+  "net_mm2d_android_orientationfaker": {
+    "label": "Orientation Control"
+  },
+  "nl_caci_osiris_student_delt": {
+    "label": "OSIRIS Deltion College"
+  },
+  "com_microsoft_office_outlook": {
+    "label": "Outlook"
+  },
+  "eu_bandainamcoent_pacman256": {
+    "label": "PAC-MAN 256"
+  },
+  "tv_parsec_client": {
+    "label": "Parsec"
+  },
+  "com_paypal_android_p2pmobile": {
+    "label": "PayPal"
+  },
+  "com_google_android_dialer": {
+    "label": "Phone"
+  },
+  "com_google_android_apps_photos": {
+    "label": "Photos"
+  },
+  "ru_spaple_pinterest_downloader": {
+    "label": "Pinget"
+  },
+  "com_pinterest": {
+    "label": "Pinterest"
+  },
+  "com_ea_game_pvzfree_row": {
+    "label": "Plants vs. Zombies FREE"
+  },
+  "com_google_android_play_games": {
+    "label": "Play Games"
+  },
+  "com_android_vending": {
+    "label": "Play Store"
+  },
+  "nl_tpp_mobile_android": {
+    "label": "PostNL"
+  },
+  "com_phascinate_precisevolume": {
+    "label": "Precise Volume"
+  },
+  "proton_android_authenticator": {
+    "label": "Proton Authenticator"
+  },
+  "ch_protonmail_android": {
+    "label": "Proton Mail"
+  },
+  "proton_android_pass": {
+    "label": "Proton Pass"
+  },
+  "com_batonresearch_pump": {
+    "label": "pump.fun"
+  },
+  "im_fdx_qrcode": {
+    "label": "QR Scanner"
+  },
+  "com_nothing_soundrecorder": {
+    "label": "Recorder"
+  },
+  "app_revenge": {
+    "label": "Revenge"
+  },
+  "app_revenge_manager": {
+    "label": "Revenge Manager"
+  },
+  "com_roblox_client": {
+    "label": "Roblox"
+  },
+  "com_defaultcompany_robotdmobile01": {
+    "label": "RoboTD Mobile [01]"
+  },
+  "com_google_android_apps_safetyhub": {
+    "label": "Safety"
+  },
+  "com_pieyel_scrabble": {
+    "label": "Scrabble GO"
+  },
+  "pro_capture_screenshot": {
+    "label": "Screen Master"
+  },
+  "eu_thedarken_sdm": {
+    "label": "SD Maid"
+  },
+  "eu_thedarken_sdm_unlocker": {
+    "label": "SD Maid Pro"
+  },
+  "com_junkfood_seal": {
+    "label": "Seal"
+  },
+  "com_android_settings": {
+    "label": "Settings"
+  },
+  "com_shazam_android": {
+    "label": "Shazam"
+  },
+  "com_google_android_apps_docs_editors_sheets": {
+    "label": "Sheets"
+  },
+  "org_thoughtcrime_securesms": {
+    "label": "Signal"
+  },
+  "com_maxistar_textpad": {
+    "label": "Simple Text Editor"
+  },
+  "com_okak_sleeptimer": {
+    "label": "Sleep Timer"
+  },
+  "com_google_android_apps_docs_editors_slides": {
+    "label": "Slides"
+  },
+  "com_niksoftware_snapseed": {
+    "label": "Snapseed"
+  },
+  "com_sony_songpal_mdr": {
+    "label": "Sound Connect"
+  },
+  "com_soundcloud_android": {
+    "label": "SoundCloud"
+  },
+  "com_prismtree_sponge": {
+    "label": "Sponge"
+  },
+  "com_spotify_music": {
+    "label": "Spotify"
+  },
+  "dev_netlob_spotistats": {
+    "label": "stats.fm"
+  },
+  "com_valvesoftware_android_steam_community": {
+    "label": "Steam"
+  },
+  "com_alkapps_subx": {
+    "label": "SubX"
+  },
+  "com_github_catfriend1_syncthingandroid": {
+    "label": "Syncthing-Fork"
+  },
+  "com_tailscale_ipn": {
+    "label": "Tailscale"
+  },
+  "com_bearpty_talklife": {
+    "label": "TalkLife"
+  },
+  "tamigo_android_activities": {
+    "label": "tamigo"
+  },
+  "com_google_android_apps_tasks": {
+    "label": "Tasks"
+  },
+  "com_microsoft_teams": {
+    "label": "Teams"
+  },
+  "com_einnovation_temu": {
+    "label": "Temu"
+  },
+  "com_jletdev_terradefense": {
+    "label": "Terra Defense"
+  },
+  "com_pine_terradefense": {
+    "label": "Terra Defense"
+  },
+  "com_pinegd_terradefense": {
+    "label": "Terra Defense"
+  },
+  "com_terradefense_myapp": {
+    "label": "Terra Defense"
+  },
+  "repost_share_tiktok_nowatermark_videosave_download_videodownloader_saver": {
+    "label": "Tik Saver"
+  },
+  "ru_codeluck_tiktok_downloader": {
+    "label": "Tikget"
+  },
+  "com_abnamro_nl_tikkie": {
+    "label": "Tikkie"
+  },
+  "com_zhiliaoapp_musically_go": {
+    "label": "TikTok Lite"
+  },
+  "com_netflix_ngp_tombofthemask": {
+    "label": "Tomb of the Mask"
+  },
+  "org_lds_ldstools": {
+    "label": "Tools"
+  },
+  "com_gamespark_topking_gp": {
+    "label": "Top Lords"
+  },
+  "com_google_android_apps_translate": {
+    "label": "Translate"
+  },
+  "tv_twitch_android_app": {
+    "label": "Twitch"
+  },
+  "vladyslavpohrebniakov_uninstaller": {
+    "label": "UnApp"
+  },
+  "nl_mediapp_pharmeon": {
+    "label": "Uw Zorg Online"
+  },
+  "com_ai_venice": {
+    "label": "Venice AI"
+  },
+  "videoeditor_videomaker_videoeditorforyoutube": {
+    "label": "Video Maker"
+  },
+  "video_watermaker_remover_logo_videowatermark": {
+    "label": "Video Watermark"
+  },
+  "fr_vinted": {
+    "label": "Vinted"
+  },
+  "com_google_android_apps_walletnfcrel": {
+    "label": "Wallet"
+  },
+  "com_pixelbin_watermarkremover_io": {
+    "label": "WatermarkRemover"
+  },
+  "com_nothing_weather": {
+    "label": "Weather"
+  },
+  "net_mullvad_mullvadvpn": {
+    "label": "Mullvad VPN"
+  },
+  "com_whatsapp": {
+    "label": "WhatsApp"
+  },
+  "com_transferwise_android": {
+    "label": "Wise"
+  },
+  "com_wispr_flowapp": {
+    "label": "Wispr Flow"
+  },
+  "cn_wps_moffice_eng": {
+    "label": "WPS Office"
+  },
+  "com_twitter_android": {
+    "label": "X"
+  },
+  "com_xiaomi_smarthome": {
+    "label": "Xiaomi Home"
+  },
+  "de_mash_android_calendar": {
+    "label": "Your Calendar Widget"
+  },
+  "nl_ns_spaarstation": {
+    "label": "Lekker Onderweg"
+  },
+  "droom_sleepifucan": {
+    "label": "Alarmy"
+  },
+  "com_samsung_android_ardrawing": {
+    "label": "AR Doodle"
+  },
+  "com_barclays_android_barclaysmobilebanking": {
+    "label": "Barclays"
+  },
+  "com_furryapp": {
+    "label": "BARQ!"
+  },
+  "com_samsung_android_bixby_agent": {
+    "label": "Bixby"
+  },
+  "com_sec_android_app_sbrowser": {
+    "label": "Browser"
+  },
+  "com_sec_android_app_popupcalculator": {
+    "label": "Calculator"
+  },
+  "com_samsung_android_calendar": {
+    "label": "Calendar"
+  },
+  "com_sec_android_app_camera": {
+    "label": "Camera"
+  },
+  "com_chase_intl": {
+    "label": "Chase"
+  },
+  "thrillseeker_app_chessington": {
+    "label": "Chessington World of Adventures"
+  },
+  "com_sec_android_app_clockpackage": {
+    "label": "Clock"
+  },
+  "com_samsung_android_app_contacts": {
+    "label": "Contacts"
+  },
+  "com_microsoft_copilot": {
+    "label": "Copilot"
+  },
+  "com_samsung_android_app_sketchbook": {
+    "label": "Creative studio"
+  },
+  "com_imaginecurve_curve_prd": {
+    "label": "Curve Pay"
+  },
+  "com_deliveroo_orderapp": {
+    "label": "Deliveroo"
+  },
+  "com_deviantart_android_damobile": {
+    "label": "DeviantArt"
+  },
+  "com_disney_disneyplus": {
+    "label": "Disney+"
+  },
+  "org_dolphinemu_dolphinemu": {
+    "label": "Dolphin Emulator"
+  },
+  "com_microsoft_emmx": {
+    "label": "Edge"
+  },
+  "com_microsoft_office_excel": {
+    "label": "Excel"
+  },
+  "com_samsung_android_app_find": {
+    "label": "Find"
+  },
+  "com_sec_android_gallery3d": {
+    "label": "Gallery"
+  },
+  "com_samsung_android_game_gamehome": {
+    "label": "Gaming Hub"
+  },
+  "com_google_android_inputmethod_latin": {
+    "label": "Gboard"
+  },
+  "com_samsung_sree": {
+    "label": "Global Goals"
+  },
+  "com_google_android_videos": {
+    "label": "Google TV"
+  },
+  "ai_x_grok": {
+    "label": "Grok"
+  },
+  "com_sec_android_app_shealth": {
+    "label": "Health"
+  },
+  "com_indeed_android_jobsearch": {
+    "label": "Indeed Job Search"
+  },
+  "com_google_ar_lens": {
+    "label": "Lens"
+  },
+  "com_linkedin_android": {
+    "label": "LinkedIn"
+  },
+  "com_microsoft_office_officehubrow": {
+    "label": "M365 Copilot"
+  },
+  "com_samsung_android_voc": {
+    "label": "Members"
+  },
+  "com_samsung_android_messaging": {
+    "label": "Messages"
+  },
+  "uk_co_metrobus": {
+    "label": "Metrobus"
+  },
+  "co_uk_getmondo": {
+    "label": "Monzo"
+  },
+  "com_sec_android_app_music": {
+    "label": "Music"
+  },
+  "com_sec_android_app_myfiles": {
+    "label": "My Files"
+  },
+  "com_stonegate_mypub_iorder": {
+    "label": "My Pub"
+  },
+  "com_google_android_apps_magazines": {
+    "label": "News"
+  },
+  "com_samsung_android_app_spage": {
+    "label": "News"
+  },
+  "com_nintendo_znca": {
+    "label": "Nintendo Switch App"
+  },
+  "com_samsung_android_app_notes": {
+    "label": "Notes"
+  },
+  "com_microsoft_skydrive": {
+    "label": "OneDrive"
+  },
+  "com_cbs_ca": {
+    "label": "Paramount+"
+  },
+  "com_sec_penup": {
+    "label": "PENUP"
+  },
+  "com_samsung_android_dialer": {
+    "label": "Phone"
+  },
+  "com_google_android_apps_playconsole": {
+    "label": "Play Console"
+  },
+  "com_google_android_music": {
+    "label": "Play Music"
+  },
+  "com_google_android_apps_podcasts": {
+    "label": "Podcasts"
+  },
+  "com_amazon_avod_thirdpartyclient": {
+    "label": "Prime Video"
+  },
+  "com_nsandi_nsiprizechecker": {
+    "label": "Prize checker"
+  },
+  "ch_protonvpn_android": {
+    "label": "Proton VPN"
+  },
+  "co_uk_aviva_quotemehappyconnect": {
+    "label": "Quotemehappy Connect"
+  },
+  "com_reddit_frontpage": {
+    "label": "Reddit"
+  },
+  "com_samsung_android_app_reminder": {
+    "label": "Reminder"
+  },
+  "com_bellcarriagelimited_redhill": {
+    "label": "RoadRunners Gatwick"
+  },
+  "com_samsung_android_samsungpass": {
+    "label": "Samsung Pass"
+  },
+  "com_samsung_ecomm_global_gbr": {
+    "label": "Samsung Shop"
+  },
+  "com_compassfree_digitalcompass_forandroid_app": {
+    "label": "Smart Compass"
+  },
+  "com_sec_android_easymover": {
+    "label": "Smart Switch"
+  },
+  "com_samsung_android_oneconnect": {
+    "label": "SmartThings"
+  },
+  "com_valvesoftware_android_steam_friendsui": {
+    "label": "Steam Chat"
+  },
+  "com_sec_android_app_samsungapps": {
+    "label": "Store"
+  },
+  "org_telegram_messenger": {
+    "label": "Telegram"
+  },
+  "com_netpulse_mobile_thegymgroup": {
+    "label": "The Gym Group"
+  },
+  "io_attractions_thorpepark": {
+    "label": "Thorpe Park"
+  },
+  "com_zhiliaoapp_musically": {
+    "label": "TikTok"
+  },
+  "com_samsung_android_app_tips": {
+    "label": "Tips"
+  },
+  "com_thetrainline": {
+    "label": "Trainline"
+  },
+  "com_toofifi_mobile": {
+    "label": "tranScreen"
+  },
+  "com_trello": {
+    "label": "Trello"
+  },
+  "com_samsung_android_tvplus": {
+    "label": "TV"
+  },
+  "com_ubercab": {
+    "label": "Uber"
+  },
+  "com_ubercab_eats": {
+    "label": "Uber Eats"
+  },
+  "com_unity3d_mobileremote": {
+    "label": "Unity Remote"
+  },
+  "com_universalstudios_orlandoresort": {
+    "label": "Universal FL"
+  },
+  "com_media_bestrecorder_audiorecorder": {
+    "label": "Voice Recorder"
+  },
+  "com_sec_android_app_voicenote": {
+    "label": "Voice Recorder"
+  },
+  "com_cepstral_flamethrower": {
+    "label": "VoiceForge"
+  },
+  "com_samsung_android_spay": {
+    "label": "Wallet"
+  },
+  "com_waze": {
+    "label": "Waze"
+  },
+  "com_samsung_android_app_watchmanager": {
+    "label": "Wearable"
+  },
+  "com_wetherspoon_orderandpay": {
+    "label": "Wetherspoon"
+  },
+  "com_microsoft_xboxone_smartglass": {
+    "label": "XBOX"
+  },
+  "com_yoti_mobile_android_live": {
+    "label": "Yoti ID"
+  },
+  "com_camerasideas_trimmer": {
+    "label": "YouCut - Video Editor"
+  },
+  "com_google_android_youtube": {
+    "label": "YouTube"
+  },
+  "com_google_android_apps_youtube_music": {
+    "label": "YT Music"
+  },
+  "com_google_android_apps_youtube_creator": {
+    "label": "YT Studio"
+  },
+  "com_nothing_smartcenter": {
+    "label": "Nothing X"
+  },
+  "com_nianticlabs_pokemongo": {
+    "label": "Pokémon GO"
+  },
+  "com_techtreegames_thetower": {
+    "label": "The Tower"
+  },
+  "com_zeptolab_thieves_google": {
+    "label": "King of Thieves"
+  },
+  "com_n3twork_tetris": {
+    "label": "Tetris"
+  },
+  "com_zutgames_ilovehue2": {
+    "label": "I Love Hue Too"
+  },
+  "com_wb_headsup": {
+    "label": "Heads Up!"
+  },
+  "com_appspot_orium_blog_crossword_eng": {
+    "label": "Crosswords"
+  },
+  "com_ketchapp_donttouchthespikes": {
+    "label": "Don't Touch The Spikes"
+  },
+  "com_dvdfu_chicken2": {
+    "label": "Chiki"
+  },
+  "com_wemademax_projectsb": {
+    "label": "Dragon BUURRP!"
+  },
+  "com_zeptolab_ctr2_f2p_google": {
+    "label": "Cut the Rope 2"
+  },
+  "com_zm_nuts": {
+    "label": "Nut Sort"
+  },
+  "me_pou_app": {
+    "label": "Pou"
+  },
+  "com_zeptolab_monsters_free_google": {
+    "label": "Pudding Monsters"
+  },
+  "com_ea_gp_bej3": {
+    "label": "Classic"
+  },
+  "br_com_tapps_evolutiongalaxy": {
+    "label": "Evolution Galaxy"
+  },
+  "com_ninjakiwi_bloonstd6": {
+    "label": "Bloons TD 6"
+  },
+  "com_ninjakiwi_btdadventuretime": {
+    "label": "Bloons Adventure Time TD"
+  },
+  "com_halfbrick_jetpackjoyride": {
+    "label": "Jetpack"
+  },
+  "com_ironhidegames_android_kingdomrush": {
+    "label": "Kingdom Rush"
+  },
+  "com_grapetree_meowtower": {
+    "label": "Meow Tower"
+  },
+  "me_pou_app3d": {
+    "label": "Pou 3D"
+  },
+  "com_ea_game_pvz2_row": {
+    "label": "PvZ 2"
+  },
+  "com_ea_gp_pvzn3xt": {
+    "label": "PvZ 3"
+  },
+  "com_pvz_weebdevelopers": {
+    "label": "PVZ FirstPerson"
+  },
+  "com_sega_sonic1px": {
+    "label": "Sonic 1"
+  },
+  "com_sega_sonic2_runner": {
+    "label": "Sonic 2"
+  },
+  "com_rovio_baba": {
+    "label": "Angry Birds 2"
+  },
+  "com_vizta_wefly": {
+    "label": "ACECRAFT"
+  },
+  "com_ninjakiwi_bloonstdbattles2": {
+    "label": "Battles 2"
+  },
+  "com_ninjakiwi_monkeycity": {
+    "label": "Monkey City"
+  },
+  "com_fdgentertainment_supercatbros_gp": {
+    "label": "Super Cat Bros"
+  },
+  "com_neutronized_supercattales2": {
+    "label": "Super Cat Tales 2"
+  },
+  "com_neutronized_supercattalespaws": {
+    "label": "Super Cat Tales: PAWS"
+  },
+  "com_poncle_vampiresurvivors": {
+    "label": "Vampire Survivors"
+  },
+  "com_spandone_everythingkey": {
+    "label": "The Everything Key"
+  },
+  "dev_bikram_obtainx": {
+    "label": "ObtainX"
+  },
+  "moe_shizuku_privileged_api": {
+    "label": "Shizuku"
+  },
+  "com_tradingview_tradingviewapp": {
+    "label": "TradingView"
+  }
+}

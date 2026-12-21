@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="124 116 184 197">
+<!-- Galaxy Store: the shopping bag with its handle, two dots and the band at the bottom, drawn from measurements
+     of the app's own icon (export fg.png): body 172 wide with corner radii 8 (top) and 25.5 (bottom), handle a
+     ring (radius 50 and 32.7) above the bag, dots radius 9.8, band from y 283 (M17). The white bag takes the
+     tile's pink-red (R9); the dots and the space under the handle show the tile in the app, so they are
+     see-through; the handle keeps its light pink and the band its light coral, as in the app. Flat (M16). -->
+<defs>
+<path id="b" d="M137.75 163.75H294A8 8 0 0 1 302 171.75V282.25A25.5 25.5 0 0 1 276.5 307.75H155.25A25.5 25.5 0 0 1 129.75 282.25V171.75A8 8 0 0 1 137.75 163.75Z"/>
+<clipPath id="h"><rect x="150" y="100" width="130" height="65"/></clipPath>
+<clipPath id="s"><rect x="120" y="283" width="200" height="40"/></clipPath>
+</defs>
+<path clip-path="url(#h)" fill="#FFC1D5" fill-rule="evenodd" d="M165.8 172A50.1 50.1 0 1 0 266 172A50.1 50.1 0 1 0 165.8 172ZM183.2 172A32.7 32.7 0 1 0 248.6 172A32.7 32.7 0 1 0 183.2 172Z"/>
+<path fill="#FC2B52" fill-rule="evenodd" d="M137.75 163.75H294A8 8 0 0 1 302 171.75V282.25A25.5 25.5 0 0 1 276.5 307.75H155.25A25.5 25.5 0 0 1 129.75 282.25V171.75A8 8 0 0 1 137.75 163.75ZM165 184.7A9.8 9.8 0 1 0 184.6 184.7A9.8 9.8 0 1 0 165 184.7ZM247.1 184.7A9.8 9.8 0 1 0 266.7 184.7A9.8 9.8 0 1 0 247.1 184.7Z"/>
+<use href="#b" clip-path="url(#s)" fill="#FD959E"/>
+</svg>

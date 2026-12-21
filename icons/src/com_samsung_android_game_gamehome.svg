@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="106 106 300 300">
+<!-- Gaming Hub: the two white rings, the yellow X and the cyan ring, drawn exactly from measurements of the 512 px Galaxy Store
+     icon (M17, M19): rings radius 63.9 with holes 31.0 on a 163.5 grid, the X two crossing bars 134.8 long and 35.8 wide. The
+     white rings take the tile's purple, a little lighter so they show on dark grey (R9, R24); the X and the cyan ring keep their
+     colours. Flat, without the 3D shading (M16). -->
+<path fill="#8B2EF7" fill-rule="evenodd" d="M110.19 173.93A63.9 63.9 0 1 0 237.99 173.93A63.9 63.9 0 1 0 110.19 173.93ZM143.09 173.93A31.0 31.0 0 1 0 205.09 173.93A31.0 31.0 0 1 0 143.09 173.93ZM273.75 337.50A63.9 63.9 0 1 0 401.55 337.50A63.9 63.9 0 1 0 273.75 337.50ZM306.65 337.50A31.0 31.0 0 1 0 368.65 337.50A31.0 31.0 0 1 0 306.65 337.50Z"/>
+<path fill="#5CEFEF" fill-rule="evenodd" d="M110.19 337.64A63.9 63.9 0 1 0 237.99 337.64A63.9 63.9 0 1 0 110.19 337.64ZM143.09 337.64A31.0 31.0 0 1 0 205.09 337.64A31.0 31.0 0 1 0 143.09 337.64Z"/>
+<g fill="#F5DC1C"><rect x="270.10" y="159.30" width="134.80" height="35.80" rx="2" transform="rotate(45 337.5 177.2)"/><rect x="270.10" y="159.30" width="134.80" height="35.80" rx="2" transform="rotate(-45 337.5 177.2)"/></g>
+</svg>

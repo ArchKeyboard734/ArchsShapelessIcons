@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="29 28 921 918">
+<!-- Brawl Stars: the star badge with the skull, redrawn as clean vector shapes from the image Arch sent
+     (faces, rim, ring and skull measured from that image) -->
+<path fill="#FFFFFF" d="M491.5 480.5L612 28L398 157L150 152Z"/>
+<path fill="#FFE25C" d="M491.5 480.5L150 152L157 399L29 611Z"/>
+<path fill="#FFB822" d="M491.5 480.5L29 611L245 728L367 946Z"/>
+<path fill="#CA5E41" d="M491.5 480.5L367 946L579 818L829 823Z"/>
+<path fill="#FFB822" d="M491.5 480.5L829 823L824 575L950 364Z"/>
+<path fill="#FFE25C" d="M491.5 480.5L950 364L736 248L612 28Z"/>
+<circle fill="#FFE25C" cx="487.3" cy="491.8" r="297"/>
+<circle fill="#000000" cx="491.5" cy="480.5" r="290"/>
+<g transform="rotate(15 491.5 480.5)">
+<path fill="#FFBE22" d="M247 480.5A244.5 241 0 0 1 736 480.5A244.5 197.7 0 0 1 618.5 649.44L618.5 676.5A28 28 0 0 1 590.5 704.5L392.5 704.5A28 28 0 0 1 364.5 676.5L364.5 649.44A244.5 197.7 0 0 1 247 480.5Z"/>
+<ellipse fill="#000000" cx="383.5" cy="525.2" rx="70.2" ry="72.7"/>
+<ellipse fill="#000000" cx="605.2" cy="525.2" rx="70.2" ry="72.7"/>
+<path stroke="#000000" stroke-width="32.2" stroke-linecap="round" d="M431.94 429.94L463.06 461.06M553.56 429.94L522.44 461.06"/>
+<path fill="#000000" d="M489.48 557.6 A4 4 0 0 1 496.33 557.71 L522.94 603.38 A4 4 0 0 1 519.42 609.4 L464.61 608.6 A4 4 0 0 1 461.29 602.48 Z"/>
+<ellipse fill="#FFFFFF" cx="387.8" cy="349.5" rx="85.05" ry="55.55" transform="rotate(-32.1 387.8 349.5)"/>
+</g>
+</svg>
+

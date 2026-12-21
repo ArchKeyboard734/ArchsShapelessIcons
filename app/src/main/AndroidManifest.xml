@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Lets the app see every app that shows up in the launcher (needed for the list, the comparison and the export). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="ASI"
+        android:icon="@drawable/ic_launcher"
+        android:theme="@style/AppTheme">
+
+        <!-- Hands the icon pictures (from "copy" with icons switched on) to the app they're shared with,
+             read-only and only for that share. -->
+        <provider
+            android:name=".SharedFiles"
+            android:authorities="com.arch.shapeless.shared"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- adjustResize: the icon list gets shorter when the keyboard opens, so nothing hides behind it.
+             configChanges: turning the phone keeps the screen as it is instead of starting it over.
+             Wallpaper theme (MainTheme, in res/values/styles.xml): the window lets the phone's real wallpaper show through
+             (used by the see-through background). -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/MainTheme"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- These tell launchers "this app is an icon pack". -->
+            <intent-filter>
+                <action android:name="org.adw.launcher.THEMES" />
+                <action android:name="com.gau.go.launcherex.theme" />
+                <action android:name="com.novalauncher.THEME" />
+                <action android:name="com.teslacoilsw.launcher.THEME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="com.anddoes.launcher.THEME" />
+                <category android:name="com.fede.launcher.THEME_ICONPACK" />
+                <category android:name="com.teslacoilsw.launcher.THEME" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
