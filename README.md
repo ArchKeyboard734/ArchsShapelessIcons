@@ -7,7 +7,7 @@
 **Arch's Shapeless Icons**<br>
 An Android icon pack with transparent backgrounds, recognizable logos, and more room for the artwork.
 
-[![Latest release](https://img.shields.io/github/v/release/ArchKeyboard734/ASI?label=release&color=e31300)](../../releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/ArchKeyboard734/ArchsShapelessIcons?label=release&color=e31300)](../../releases/latest)
 [![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84)](#get-started)
 [![Icons](https://img.shields.io/badge/icons-322-e31300)](#whats-in-it)
 
@@ -42,7 +42,7 @@ An Android icon pack with transparent backgrounds, recognizable logos, and more 
 Use [Obtainium](https://github.com/ImranR98/Obtainium) to follow releases.
 
 1. Install Obtainium and select **Add App**.
-2. Enter `https://github.com/ArchKeyboard734/ASI`.
+2. Enter `https://github.com/ArchKeyboard734/ArchsShapelessIcons`.
 3. Install ASI through Obtainium and configure automatic update checks.
 
 Android may require confirmation for installations or updates. ASI uses a new signing key, so an older installation signed with another key must be uninstalled before installing ASI.
