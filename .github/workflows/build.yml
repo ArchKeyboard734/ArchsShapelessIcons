@@ -56,9 +56,10 @@ jobs:
           ASI_SIGNING_PASSWORD: ${{ secrets.ASI_SIGNING_PASSWORD }}
         run: gradle assembleRelease --no-daemon
 
-      - name: Rename APK
+      # Keep one stable asset name for the README and APK update clients.
+      - name: Prepare ASI.apk
         if: env.SKIP != '1'
-        run: cp app/build/outputs/apk/release/app-release.apk ASI-v${{ env.VERSION }}.apk
+        run: cp app/build/outputs/apk/release/app-release.apk ASI.apk
 
       - name: Publish release
         if: env.SKIP != '1'
@@ -67,5 +68,5 @@ jobs:
           tag_name: v${{ env.VERSION }}
           name: ASI v${{ env.VERSION }}
           body: ${{ github.event.head_commit.message }}
-          files: ASI-v${{ env.VERSION }}.apk
+          files: ASI.apk
           make_latest: true

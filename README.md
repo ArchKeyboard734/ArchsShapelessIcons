@@ -11,7 +11,7 @@ An Android icon pack with transparent backgrounds, recognizable logos, and more 
 [![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84)](#get-started)
 [![Icons](https://img.shields.io/badge/icons-322-e31300)](#whats-in-it)
 
-### [⬇ Download ASI](../../releases/latest)
+### [⬇ Download ASI](https://github.com/ArchKeyboard734/ArchsShapelessIcons/releases/latest/download/ASI.apk)
 
 </div>
 
@@ -33,7 +33,7 @@ An Android icon pack with transparent backgrounds, recognizable logos, and more 
 
 ## Get started
 
-1. Download the latest APK from [Releases](../../releases/latest) and install it.
+1. [Download the latest APK](https://github.com/ArchKeyboard734/ArchsShapelessIcons/releases/latest/download/ASI.apk) and install it.
 2. Open your compatible Android launcher's icon pack settings and select **ASI**.
 3. Explore the ASI app to browse icons and compare them with your current icons.
 
